@@ -1,25 +1,137 @@
 parse_config:
   qmk_remove_keycode_prefix: [KC_]
   modifier_fn_map:
+    left_ctrl: Ctrl
+    right_ctrl: Ctrl
+    left_shift: Shift
+    right_shift: Shift
+    left_alt: Alt
+    right_alt: AltGr
+    left_gui: Super
+    right_gui: Super
     special_combinations:
-      left_ctrl+left_alt+left_gui: LCAG
-      left_ctrl+left_alt+left_gui+left_shift: LCAG+Sft
+      left_ctrl+left_alt+left_gui: Hyper
+      left_ctrl+left_alt+left_gui+left_shift: Hyper+Shift
   raw_binding_map:
-    ONESHOT_LEFT: {t: SymR, h: one-shot}
-    ONESHOT_RIGHT: {t: SymL, h: one-shot}
-    LEFT_THUMB_BACK: {t: BSPC, h: Ctrl}
-    RIGHT_THUMB_SPACE: {t: SPC, h: Super}
-    ENTER_MOD: {t: ENT, h: Super}
-    LEFT_SHIFT: {t: CAPS, h: Shift}
-    RIGHT_SHIFT: {t: CAPS, h: Shift}
-    GRV_LIT: {t: GRV, h: literal}
-    KC_CLEAR_FIELD: {t: Clear, h: field}
+    # Layer activators / custom keys
+    ONESHOT_LEFT: {t: SymR, h: one-shot, type: sym}
+    ONESHOT_RIGHT: {t: SymL, h: one-shot, type: sym}
+    LEFT_THUMB_BACK: {t: Bksp, h: Ctrl, type: ctrl}
+    RIGHT_THUMB_SPACE: {t: Space, h: Super, type: super}
+    ENTER_MOD: {t: Enter, h: Super, type: super}
+    LEFT_SHIFT: {t: Caps, h: Shift, type: shift}
+    RIGHT_SHIFT: {t: Caps, h: Shift, type: shift}
+    TD(TD_ESC_GAMING): {t: Esc, h: "2x Gaming"}
+    TD(TD_ESC_GAMING_REVERT): {t: Esc, h: "2x Base"}
+
+    # Modifiers
+    KC_LCTL: {t: Ctrl, type: ctrl}
+    KC_RCTL: {t: Ctrl, type: ctrl}
+    KC_LSFT: {t: Shift, type: shift}
+    KC_RSFT: {t: Shift, type: shift}
+    KC_LGUI: {t: Super, type: super}
+    KC_RGUI: {t: Super, type: super}
+    KC_LALT: {t: Alt, type: alt}
+    KC_RALT: {t: AltGr, type: altgr}
+
+    # Basic readable keys
+    KC_BSPC: Bksp
+    KC_DEL: Del
+    KC_SPC: Space
+    KC_ENT: Enter
+    KC_ESC: Esc
+    KC_TAB: Tab
+    KC_MPLY: {t: Play, h: Pause}
+    MS_BTN1: {t: Mouse, h: click}
+    KC_PGUP: PgUp
+    KC_PGDN: PgDn
+    KC_HOME: Home
+    KC_END: End
+    KC_LEFT: "←"
+    KC_RGHT: "→"
+    KC_UP: "↑"
+    KC_DOWN: "↓"
+    KC_PSCR: PrtSc
+
+    # Spanish layout symbols (unshifted)
     KC_NUBS: "<"
-    LSFT(KC_NUBS): ">"
-    MS_BTN1: "MS Btn1"
-    SELWORD: {t: Select, h: word}
+    KC_SLSH: "-"
+    KC_RBRC: "+"
+    KC_MINS: "'"
+    KC_QUOT: "´"
+    KC_SCLN: "ñ"
+
+    # SymL / SymR symbols requiring Shift
+    LSFT(KC_TAB): {t: Tab, s: Shift, type: shift}
+    LSFT(KC_1): {t: "!", s: Shift, type: shift}
+    LSFT(KC_2): {t: '"', s: Shift, type: shift}
+    LSFT(KC_4): {t: "$", s: Shift, type: shift}
+    LSFT(KC_5): {t: "%", s: Shift, type: shift}
+    LSFT(KC_6): {t: "&", s: Shift, type: shift}
+    LSFT(KC_7): {t: "/", s: Shift, type: shift}
+    LSFT(KC_8): {t: "(", s: Shift, type: shift}
+    LSFT(KC_9): {t: ")", s: Shift, type: shift}
+    LSFT(KC_0): {t: "=", s: Shift, type: shift}
+    LSFT(KC_RBRC): {t: "*", s: Shift, type: shift}
+    LSFT(KC_LBRC): {t: "^", s: Shift, type: shift}
+    LSFT(KC_COMM): {t: ";", s: Shift, type: shift}
+    LSFT(KC_DOT): {t: ":", s: Shift, type: shift}
+    LSFT(KC_NUBS): {t: ">", s: Shift, type: shift}
+
+    # SymL / SymR symbols requiring AltGr
+    RALT(KC_1): {t: "|", s: AltGr, type: altgr}
+    RALT(KC_2): {t: "@", s: AltGr, type: altgr}
+    RALT(KC_3): {t: "#", s: AltGr, type: altgr}
+    RALT(KC_4): {t: "~", s: AltGr, type: altgr}
+    RALT(KC_LBRC): {t: "[", s: AltGr, type: altgr}
+    RALT(KC_RBRC): {t: "]", s: AltGr, type: altgr}
+    RALT(KC_QUOT): {t: "{", s: AltGr, type: altgr}
+    RALT(KC_NUHS): {t: "}", s: AltGr, type: altgr}
+    RALT(KC_GRV): {t: '\', s: AltGr, type: altgr}
+
+    # Text / editing helpers
+    GRV_LIT: {t: "`"}
+    KC_CLEAR_FIELD: {t: Clear, h: field}
     SELWBAK: {t: Select, h: word back}
-    SILENCE_DISCORD: {t: Discord, h: silence}
-    MUTE_DISCORD: {t: Discord, h: mute}
-    TD(TD_ESC_GAMING): {t: ESC, h: 2x Gaming}
-    TD(TD_ESC_GAMING_REVERT): {t: ESC, h: 2x Base}
+    SELWORD: {t: Select, h: word}
+
+    # Discord global shortcuts (Hyprland: Super+Shift+F8 = deafen, F9 = mute)
+    MUTE_DISCORD: {t: Deafen}
+    SILENCE_DISCORD: {t: Mute}
+
+    # Nav layer: Hyprland Hyper (Ctrl+Alt+Super) actions
+    LCAG(LSFT(KC_1)): {t: "Workspace 1", s: "Move to WS 1", type: hyper}
+    LCAG(LSFT(KC_2)): {t: "Workspace 2", s: "Move to WS 2", type: hyper}
+    LCAG(LSFT(KC_3)): {t: "Workspace 3", s: "Move to WS 3", type: hyper}
+    LCAG(LSFT(KC_4)): {t: "Workspace 4", s: "Move to WS 4", type: hyper}
+    LCAG(LSFT(KC_5)): {t: "Workspace 5", s: "Move to WS 5", type: hyper}
+    LCAG(KC_1): {t: "Workspace 1", type: hyper}
+    LCAG(KC_2): {t: "Workspace 2", type: hyper}
+    LCAG(KC_3): {t: "Workspace 3", type: hyper}
+    LCAG(KC_4): {t: "Workspace 4", type: hyper}
+    LCAG(KC_5): {t: "Workspace 5", type: hyper}
+    LCAG(KC_6): {t: "Workspace 6", type: hyper}
+    LCAG(KC_7): {t: "Workspace 7", type: hyper}
+    LCAG(KC_8): {t: "Workspace 8", type: hyper}
+    LCAG(KC_9): {t: "Workspace 9", type: hyper}
+    LCAG(KC_SPC): {t: Hyper, h: Space, type: hyper}
+    LCAG(KC_ENT): {t: Hyper, h: Enter, type: hyper}
+    LSG(KC_M): {t: Shift, h: "Super+M", type: hyper}
+
+draw_config:
+  svg_extra_style: |
+    /* Modifier colors */
+    rect.super, .layer-Super rect.key { fill: #dbeafe; }
+    text.super, .layer-Super text.key { fill: #1e3a8a; }
+    rect.ctrl, .layer-Ctrl rect.key { fill: #ffedd5; }
+    text.ctrl, .layer-Ctrl text.key { fill: #9a3412; }
+    rect.shift { fill: #fef9c3; }
+    text.shift { fill: #854d0e; }
+    rect.altgr { fill: #dcfce7; }
+    text.altgr { fill: #166534; }
+    rect.alt { fill: #f3e8ff; }
+    text.alt { fill: #6b21a8; }
+    rect.sym { fill: #ccfbf1; }
+    text.sym { fill: #115e59; }
+    rect.hyper { fill: #ede9fe; }
+    text.hyper { fill: #5b21b6; }

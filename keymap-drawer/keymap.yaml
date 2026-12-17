@@ -1,7 +1,7 @@
 layout: {qmk_keyboard: pandakb/lily58, layout_name: LAYOUT}
 layers:
   Base:
-  - - {t: ESC, h: 2x Gaming}
+  - - {t: Esc, h: 2x Gaming}
     - '1'
     - '2'
     - '3'
@@ -12,57 +12,90 @@ layers:
     - '8'
     - '9'
     - '0'
-    - '-'
-  - [TAB, Q, W, E, R, T, Y, U, I, O, P, ESC]
-  - [LCTL, A, S, D, F, G, H, J, K, L, ;, '''']
-  - [LSFT, Z, X, C, V, B, MS Btn1, MPLY, N, M, ',', .]
-  - - /
-    - RSFT
-    - LGUI
-    - LALT
-    - {t: SymR, h: one-shot}
-    - {t: BSPC, h: Ctrl}
-    - {t: SPC, h: Super}
-    - {t: SymL, h: one-shot}
-    - ENT
-    - RGUI
+    - ''''
+  - [Tab, Q, W, E, R, T, Y, U, I, O, P, Esc]
+  - - {t: Ctrl, type: ctrl}
+    - A
+    - S
+    - D
+    - F
+    - G
+    - H
+    - J
+    - K
+    - L
+    - ñ
+    - ´
+  - - {t: Shift, type: shift}
+    - Z
+    - X
+    - C
+    - V
+    - B
+    - {t: Mouse, h: click}
+    - {t: Play, h: Pause}
+    - N
+    - M
+    - ','
+    - .
+  - - '-'
+    - {t: Shift, type: shift}
+    - {t: Super, type: super}
+    - {t: Alt, type: alt}
+    - {t: SymR, h: one-shot, type: sym}
+    - {t: Bksp, h: Ctrl, type: ctrl}
+    - {t: Space, h: Super, type: super}
+    - {t: SymL, h: one-shot, type: sym}
+    - Enter
+    - {t: Super, type: super}
   Nav:
-  - ['', LCAG+Sft+1, LCAG+Sft+2, LCAG+Sft+3, LCAG+Sft+4, LCAG+Sft+5, '', '', PGUP, '', '', '']
+  - - ''
+    - {t: Workspace 1, s: Move to WS 1, type: hyper}
+    - {t: Workspace 2, s: Move to WS 2, type: hyper}
+    - {t: Workspace 3, s: Move to WS 3, type: hyper}
+    - {t: Workspace 4, s: Move to WS 4, type: hyper}
+    - {t: Workspace 5, s: Move to WS 5, type: hyper}
+    - ''
+    - ''
+    - PgUp
+    - ''
+    - ''
+    - ''
   - - ''
     - {t: Clear, h: field}
-    - LCAG+7
-    - LCAG+8
-    - LCAG+9
+    - {t: Workspace 7, type: hyper}
+    - {t: Workspace 8, type: hyper}
+    - {t: Workspace 9, type: hyper}
     - ''
     - ''
     - {t: Select, h: word back}
-    - UP
+    - ↑
     - {t: Select, h: word}
     - ''
     - ''
   - - {t: ▽, type: trans}
-    - LCAG+SPC
-    - LCAG+1
-    - LCAG+2
-    - LCAG+3
-    - LCAG+ENT
-    - HOME
-    - LEFT
-    - DOWN
-    - RGHT
-    - END
+    - {t: Hyper, h: Space, type: hyper}
+    - {t: Workspace 1, type: hyper}
+    - {t: Workspace 2, type: hyper}
+    - {t: Workspace 3, type: hyper}
+    - {t: Hyper, h: Enter, type: hyper}
+    - Home
+    - ←
+    - ↓
+    - →
+    - End
     - ''
   - - {t: ▽, type: trans}
     - ''
-    - LCAG+4
-    - LCAG+5
-    - LCAG+6
+    - {t: Workspace 4, type: hyper}
+    - {t: Workspace 5, type: hyper}
+    - {t: Workspace 6, type: hyper}
     - ''
     - ''
     - ''
     - ''
-    - Sft+Gui+M
-    - PGDN
+    - {t: Shift, h: Super+M, type: hyper}
+    - PgDn
     - ''
   - - ''
     - {t: ▽, type: trans}
@@ -75,33 +108,33 @@ layers:
     - {t: ▽, type: trans}
     - {t: ▽, type: trans}
   Super:
-  - ['', Gui+1, Gui+2, Gui+3, Gui+4, Gui+5, Gui+6, Gui+7, Gui+8, Gui+9, Gui+0, '']
-  - ['', Gui+Q, Gui+W, Gui+E, Gui+R, Gui+T, Gui+Y, Gui+U, Gui+I, Gui+O, Gui+P, '']
+  - ['', Super+1, Super+2, Super+3, Super+4, Super+5, Super+6, Super+7, Super+8, Super+9, Super+0, '']
+  - ['', Super+Q, Super+W, Super+E, Super+R, Super+T, Super+Y, Super+U, Super+I, Super+O, Super+P, '']
   - - {t: ▽, type: trans}
-    - Gui+A
-    - Gui+S
-    - Gui+D
-    - Gui+F
-    - Gui+G
-    - Gui+H
-    - Gui+J
-    - Gui+K
-    - Gui+L
-    - Gui+;
+    - Super+A
+    - Super+S
+    - Super+D
+    - Super+F
+    - Super+G
+    - Super+H
+    - Super+J
+    - Super+K
+    - Super+L
+    - Super+;
     - ''
   - - {t: ▽, type: trans}
-    - Gui+Z
-    - Gui+X
-    - Gui+C
-    - Gui+V
-    - Gui+B
+    - Super+Z
+    - Super+X
+    - Super+C
+    - Super+V
+    - Super+B
     - ''
     - ''
-    - Gui+N
-    - Gui+M
-    - Gui+,
-    - Gui+.
-  - - Gui+/
+    - Super+N
+    - Super+M
+    - Super+,
+    - Super+.
+  - - Super+/
     - {t: ▽, type: trans}
     - {t: ▽, type: trans}
     - {t: ▽, type: trans}
@@ -112,33 +145,33 @@ layers:
     - {t: ▽, type: trans}
     - {t: ▽, type: trans}
   Ctrl:
-  - ['', Ctl+1, Ctl+2, Ctl+3, Ctl+4, Ctl+5, Ctl+6, Ctl+7, Ctl+8, Ctl+9, Ctl+0, '']
-  - ['', Ctl+Q, Ctl+W, Ctl+E, Ctl+R, Ctl+T, Ctl+Y, Ctl+U, Ctl+I, Ctl+O, Ctl+P, '']
+  - ['', Ctrl+1, Ctrl+2, Ctrl+3, Ctrl+4, Ctrl+5, Ctrl+6, Ctrl+7, Ctrl+8, Ctrl+9, Ctrl+0, '']
+  - ['', Ctrl+Q, Ctrl+W, Ctrl+E, Ctrl+R, Ctrl+T, Ctrl+Y, Ctrl+U, Ctrl+I, Ctrl+O, Ctrl+P, '']
   - - {t: ▽, type: trans}
-    - Ctl+A
-    - Ctl+S
-    - Ctl+D
-    - Ctl+F
-    - Ctl+G
-    - Ctl+H
-    - Ctl+J
-    - Ctl+K
-    - Ctl+L
-    - Ctl+;
+    - Ctrl+A
+    - Ctrl+S
+    - Ctrl+D
+    - Ctrl+F
+    - Ctrl+G
+    - Ctrl+H
+    - Ctrl+J
+    - Ctrl+K
+    - Ctrl+L
+    - Ctrl+;
     - ''
   - - {t: ▽, type: trans}
-    - Ctl+Z
-    - Ctl+X
-    - Ctl+C
-    - Ctl+V
-    - Ctl+B
+    - Ctrl+Z
+    - Ctrl+X
+    - Ctrl+C
+    - Ctrl+V
+    - Ctrl+B
     - ''
     - ''
-    - Ctl+N
-    - Ctl+M
-    - Ctl+,
-    - Ctl+.
-  - - Ctl+/
+    - Ctrl+N
+    - Ctrl+M
+    - Ctrl+,
+    - Ctrl+.
+  - - Ctrl+/
     - {t: ▽, type: trans}
     - {t: ▽, type: trans}
     - {t: ▽, type: trans}
@@ -150,12 +183,12 @@ layers:
     - {t: ▽, type: trans}
   SymL:
   - ['', F1, F2, F3, F4, F5, '', '', '', '', '', '']
-  - - Sft+TAB
-    - {t: GRV, h: literal}
+  - - {t: Tab, s: Shift, type: shift}
+    - '`'
     - <
-    - '>'
-    - /
-    - AltGr+1
+    - {t: '>', s: Shift, type: shift}
+    - '-'
+    - {t: '|', s: AltGr, type: altgr}
     - ''
     - ''
     - ''
@@ -163,11 +196,11 @@ layers:
     - ''
     - ''
   - - {t: ▽, type: trans}
-    - Sft+1
-    - Sft+]
-    - Sft+7
-    - Sft+0
-    - Sft+6
+    - {t: '!', s: Shift, type: shift}
+    - {t: '*', s: Shift, type: shift}
+    - {t: /, s: Shift, type: shift}
+    - {t: '=', s: Shift, type: shift}
+    - {t: '&', s: Shift, type: shift}
     - ''
     - ''
     - ''
@@ -175,11 +208,11 @@ layers:
     - ''
     - ''
   - - {t: ▽, type: trans}
-    - AltGr+4
-    - ']'
-    - AltGr+[
-    - AltGr+]
-    - Sft+5
+    - {t: '~', s: AltGr, type: altgr}
+    - +
+    - {t: '[', s: AltGr, type: altgr}
+    - {t: ']', s: AltGr, type: altgr}
+    - {t: '%', s: Shift, type: shift}
     - ''
     - ''
     - ''
@@ -188,28 +221,39 @@ layers:
     - ''
   - - ''
     - {t: ▽, type: trans}
-    - {t: Discord, h: silence}
-    - {t: Discord, h: mute}
+    - Mute
+    - Deafen
     - {t: Clear, h: field}
-    - BSPC
-    - SPC
-    - DEL
+    - Bksp
+    - Space
+    - Del
     - {t: ▽, type: trans}
     - {t: ▽, type: trans}
   SymR:
-  - ['', '', '', '', '', '', F6, F7, F8, F9, F10, PSCR]
-  - ['', '', '', '', '', '', 'Sft+[', AltGr+', AltGr+#, Sft+4, AltGr+`, '']
+  - ['', '', '', '', '', '', F6, F7, F8, F9, F10, PrtSc]
+  - - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - {t: ^, s: Shift, type: shift}
+    - {t: '{', s: AltGr, type: altgr}
+    - {t: '}', s: AltGr, type: altgr}
+    - {t: $, s: Shift, type: shift}
+    - {t: \, s: AltGr, type: altgr}
+    - ''
   - - {t: ▽, type: trans}
     - ''
     - ''
     - ''
     - ''
     - ''
-    - AltGr+3
-    - Sft+8
-    - Sft+9
-    - Sft+,
-    - Sft+2
+    - {t: '#', s: AltGr, type: altgr}
+    - {t: (, s: Shift, type: shift}
+    - {t: ), s: Shift, type: shift}
+    - {t: ;, s: Shift, type: shift}
+    - {t: '"', s: Shift, type: shift}
     - ''
   - - {t: ▽, type: trans}
     - ''
@@ -219,22 +263,22 @@ layers:
     - ''
     - ''
     - ''
-    - AltGr+2
-    - Sft+.
+    - {t: '@', s: AltGr, type: altgr}
+    - {t: ':', s: Shift, type: shift}
     - ','
     - .
-  - - '-'
+  - - ''''
     - {t: ▽, type: trans}
-    - {t: Discord, h: silence}
-    - {t: Discord, h: mute}
-    - DEL
-    - BSPC
-    - SPC
-    - DEL
+    - Mute
+    - Deafen
+    - Del
+    - Bksp
+    - Space
+    - Del
     - {t: ▽, type: trans}
     - {t: ▽, type: trans}
   Gaming:
-  - - {t: ESC, h: 2x Base}
+  - - {t: Esc, h: 2x Base}
     - '1'
     - '2'
     - '3'
@@ -245,17 +289,39 @@ layers:
     - '8'
     - '9'
     - '0'
-    - '-'
-  - [TAB, Q, W, E, R, T, Y, U, I, O, P, ']']
-  - [LSFT, A, S, D, F, G, H, J, K, L, ;, '''']
-  - [LCTL, Z, X, C, V, B, MS Btn1, MPLY, N, M, ',', .]
-  - - /
-    - {t: CAPS, h: Shift}
-    - LALT
-    - LGUI
-    - LALT
-    - SPC
-    - {t: SPC, h: Super}
-    - {t: ENT, h: Super}
-    - RGUI
-    - RALT
+    - ''''
+  - [Tab, Q, W, E, R, T, Y, U, I, O, P, +]
+  - - {t: Shift, type: shift}
+    - A
+    - S
+    - D
+    - F
+    - G
+    - H
+    - J
+    - K
+    - L
+    - ñ
+    - ´
+  - - {t: Ctrl, type: ctrl}
+    - Z
+    - X
+    - C
+    - V
+    - B
+    - {t: Mouse, h: click}
+    - {t: Play, h: Pause}
+    - N
+    - M
+    - ','
+    - .
+  - - '-'
+    - {t: Caps, h: Shift, type: shift}
+    - {t: Alt, type: alt}
+    - {t: Super, type: super}
+    - {t: Alt, type: alt}
+    - Space
+    - {t: Space, h: Super, type: super}
+    - {t: Enter, h: Super, type: super}
+    - {t: Super, type: super}
+    - {t: AltGr, type: altgr}
