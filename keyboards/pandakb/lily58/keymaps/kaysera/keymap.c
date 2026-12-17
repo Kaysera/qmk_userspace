@@ -12,7 +12,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
         KC_TAB,             KC_Q,       KC_W,       KC_E,       KC_R,        KC_T,                              KC_Y,       KC_U,       KC_I,       KC_O,       KC_P,       KC_ESC,
         KC_LCTL,            KC_A,       KC_S,       KC_D,       KC_F,        KC_G,                              KC_H,       KC_J,       KC_K,       KC_L,       KC_SCLN,    KC_QUOT,
         KC_LSFT,            KC_Z,       KC_X,       KC_C,       KC_V,        KC_B,       MS_BTN1, KC_MPLY,      KC_N,       KC_M,       KC_COMM,    KC_DOT,     KC_SLSH,    KC_RSFT,
-                                  KC_LGUI, KC_LALT, ONESHOT_LEFT, LEFT_THUMB_BACK,                              RIGHT_THUMB_SPACE, ONESHOT_RIGHT, KC_ENT, KC_RGUI
+                                  KC_LGUI, KC_LALT, ONESHOT_LEFT, KC_BSPC,                              KC_SPC, ONESHOT_RIGHT, KC_ENT, KC_RGUI
     ),
 
     // Hyprland workspace layer: Ctrl+Alt+Gui+number switches workspace,
@@ -23,22 +23,6 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
         KC_TRNS,    LCAG(KC_SPC),     LCAG(KC_1),       LCAG(KC_2),       LCAG(KC_3),       LCAG(KC_ENT),     KC_HOME,   KC_LEFT,        KC_DOWN,    KC_RGHT,        KC_END, KC_NO,
         KC_TRNS,    KC_NO,            LCAG(KC_4),       LCAG(KC_5),       LCAG(KC_6),       KC_NO, KC_NO, KC_NO, KC_NO,     LSG(KC_M),      KC_PGDN,    KC_NO,          KC_NO,  KC_TRNS,
                     KC_TRNS, KC_TRNS,  KC_TRNS, KC_NO,                                               KC_NO, KC_NO, KC_TRNS, KC_TRNS
-    ),
-
-    [_SUPERLAYER] = LAYOUT(
-        KC_NO,      LGUI(KC_1),     LGUI(KC_2),     LGUI(KC_3),     LGUI(KC_4),     LGUI(KC_5),                 LGUI(KC_6),     LGUI(KC_7),     LGUI(KC_8),     LGUI(KC_9),     LGUI(KC_0),     KC_NO,
-        KC_NO,      LGUI(KC_Q),     LGUI(KC_W),     LGUI(KC_E),     LGUI(KC_R),     LGUI(KC_T),                 LGUI(KC_Y),     LGUI(KC_U),     LGUI(KC_I),     LGUI(KC_O),     LGUI(KC_P),     KC_NO,
-        KC_TRNS,    LGUI(KC_A),     LGUI(KC_S),     LGUI(KC_D),     LGUI(KC_F),     LGUI(KC_G),                 LGUI(KC_H),     LGUI(KC_J),     LGUI(KC_K),     LGUI(KC_L),     LGUI(KC_SCLN),  KC_NO,
-        KC_TRNS,    LGUI(KC_Z),     LGUI(KC_X),     LGUI(KC_C),     LGUI(KC_V),     LGUI(KC_B), KC_NO, KC_NO,   LGUI(KC_N),     LGUI(KC_M),     LGUI(KC_COMM),  LGUI(KC_DOT),   LGUI(KC_SLSH),  KC_TRNS,
-                    KC_TRNS, KC_TRNS, KC_TRNS, KC_NO,                                                                 KC_NO, KC_NO, KC_TRNS, KC_TRNS
-    ),
-
-    [_CTRLLAYER] = LAYOUT(
-        KC_NO,      LCTL(KC_1),     LCTL(KC_2),     LCTL(KC_3),     LCTL(KC_4),     LCTL(KC_5),                 LCTL(KC_6),     LCTL(KC_7),     LCTL(KC_8),     LCTL(KC_9),     LCTL(KC_0),     KC_NO,
-        KC_NO,      LCTL(KC_Q),     LCTL(KC_W),     LCTL(KC_E),     LCTL(KC_R),     LCTL(KC_T),                 LCTL(KC_Y),     LCTL(KC_U),     LCTL(KC_I),     LCTL(KC_O),     LCTL(KC_P),     KC_NO,
-        KC_TRNS,    LCTL(KC_A),     LCTL(KC_S),     LCTL(KC_D),     LCTL(KC_F),     LCTL(KC_G),                 LCTL(KC_H),     LCTL(KC_J),     LCTL(KC_K),     LCTL(KC_L),     LCTL(KC_SCLN),  KC_NO,
-        KC_TRNS,    LCTL(KC_Z),     LCTL(KC_X),     LCTL(KC_C),     LCTL(KC_V),     LCTL(KC_B), KC_NO, KC_NO,   LCTL(KC_N),     LCTL(KC_M),     LCTL(KC_COMM),  LCTL(KC_DOT),   LCTL(KC_SLSH),  KC_TRNS,
-                    KC_TRNS, KC_TRNS, KC_TRNS, KC_NO,                                                                 KC_NO, KC_NO, KC_TRNS, KC_TRNS
     ),
 
     [_SYMLAYERLEFT] = LAYOUT(
@@ -61,12 +45,12 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
         KC_TAB,                     KC_Q,   KC_W,   KC_E,   KC_R, KC_T,                     KC_Y,   KC_U,   KC_I,    KC_O,   KC_P,      KC_RBRC,
         KC_LSFT,                    KC_A,   KC_S,   KC_D,   KC_F, KC_G,                     KC_H,   KC_J,   KC_K,    KC_L,   KC_SCLN,   KC_QUOT,
         KC_LCTL,                    KC_Z,   KC_X,   KC_C,   KC_V, KC_B, MS_BTN1, KC_MPLY,   KC_N,   KC_M,   KC_COMM, KC_DOT, KC_SLSH,   RIGHT_SHIFT,
-                                        KC_LALT, KC_LGUI, KC_LALT, KC_SPC,           RIGHT_THUMB_SPACE, ENTER_MOD, KC_RGUI, KC_RALT
+                                        KC_LALT, KC_LGUI, KC_LALT, KC_SPC,           KC_SPC, KC_ENT, KC_RGUI, KC_RALT
     ),
 };
 
 
-const uint16_t PROGMEM dual_thumb_layer_shift[] = {LEFT_THUMB_BACK, RIGHT_THUMB_SPACE, COMBO_END};
+const uint16_t PROGMEM dual_thumb_layer_shift[] = {KC_BSPC, KC_SPC, COMBO_END};
 
 const uint16_t PROGMEM dual_shift_caps[] = {KC_LSFT, KC_RSFT, COMBO_END};
 
@@ -74,8 +58,6 @@ const uint16_t PROGMEM dual_shift_caps[] = {KC_LSFT, KC_RSFT, COMBO_END};
 const uint16_t PROGMEM encoder_map[][NUM_ENCODERS][NUM_DIRECTIONS] = {
     [_QWERTY] = { ENCODER_CCW_CW(MS_WHLD, MS_WHLU),  ENCODER_CCW_CW(KC_VOLU, KC_VOLD)  },
     [_NAVLAYER] = { ENCODER_CCW_CW(MS_WHLD, MS_WHLU),  ENCODER_CCW_CW(KC_VOLU, KC_VOLD)  },
-    [_SUPERLAYER] = { ENCODER_CCW_CW(MS_WHLD, MS_WHLU),  ENCODER_CCW_CW(KC_VOLU, KC_VOLD)  },
-    [_CTRLLAYER] = { ENCODER_CCW_CW(MS_WHLD, MS_WHLU),  ENCODER_CCW_CW(KC_VOLU, KC_VOLD)  },
     [_SYMLAYERLEFT] = { ENCODER_CCW_CW(MS_WHLD, MS_WHLU),  ENCODER_CCW_CW(RM_VALU, RM_VALD)  },
     [_SYMLAYERRIGHT] = { ENCODER_CCW_CW(MS_WHLD, MS_WHLU),  ENCODER_CCW_CW(RM_VALU, RM_VALD)  },
     [_GAMING] = { ENCODER_CCW_CW(MS_WHLD, MS_WHLU),  ENCODER_CCW_CW(KC_VOLU, KC_VOLD)  },

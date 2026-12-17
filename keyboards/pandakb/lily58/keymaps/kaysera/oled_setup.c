@@ -39,13 +39,10 @@ void oled_render_layer_state(void) {
             oled_write("Nav  ", false);
             break;
         case _SYMLAYERRIGHT:
-            oled_write("Syms ", false);
+            oled_write("SymR ", false);
             break;
         case _SYMLAYERLEFT:
-            oled_write("Syms ", false);
-            break;
-        case _SUPERLAYER:
-            oled_write("Super", false);
+            oled_write("SymL ", false);
             break;
         case _GAMING:
             oled_write("Games", false);

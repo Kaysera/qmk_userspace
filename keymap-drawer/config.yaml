@@ -16,9 +16,6 @@ parse_config:
     # Layer activators / custom keys
     ONESHOT_LEFT: {t: SymR, h: one-shot, type: sym}
     ONESHOT_RIGHT: {t: SymL, h: one-shot, type: sym}
-    LEFT_THUMB_BACK: {t: Bksp, h: Ctrl, type: ctrl}
-    RIGHT_THUMB_SPACE: {t: Space, h: Super, type: super}
-    ENTER_MOD: {t: Enter, h: Super, type: super}
     LEFT_SHIFT: {t: Caps, h: Shift, type: shift}
     RIGHT_SHIFT: {t: Caps, h: Shift, type: shift}
     TD(TD_ESC_GAMING): {t: Esc, h: "2x Gaming"}
@@ -121,10 +118,10 @@ parse_config:
 draw_config:
   svg_extra_style: |
     /* Modifier colors */
-    rect.super, .layer-Super rect.key { fill: #dbeafe; }
-    text.super, .layer-Super text.key { fill: #1e3a8a; }
-    rect.ctrl, .layer-Ctrl rect.key { fill: #ffedd5; }
-    text.ctrl, .layer-Ctrl text.key { fill: #9a3412; }
+    rect.super { fill: #dbeafe; }
+    text.super { fill: #1e3a8a; }
+    rect.ctrl { fill: #ffedd5; }
+    text.ctrl { fill: #9a3412; }
     rect.shift { fill: #fef9c3; }
     text.shift { fill: #854d0e; }
     rect.altgr { fill: #dcfce7; }

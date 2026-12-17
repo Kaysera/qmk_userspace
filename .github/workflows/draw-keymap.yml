@@ -39,7 +39,7 @@ jobs:
         run: qmk c2json --no-cpp "$GITHUB_WORKSPACE/keyboards/pandakb/lily58/keymaps/kaysera/keymap.c" -o "$RUNNER_TEMP/keymap.json"
 
       - name: Parse keymap
-        run: keymap -c keymap-drawer/config.yaml parse -q "$RUNNER_TEMP/keymap.json" -c 12 --layer-names Base Nav Super Ctrl SymL SymR Gaming -o keymap-drawer/keymap.yaml
+        run: keymap -c keymap-drawer/config.yaml parse -q "$RUNNER_TEMP/keymap.json" -c 12 --layer-names Base Nav SymL SymR Gaming -o keymap-drawer/keymap.yaml
 
       - name: Draw keymap
         run: keymap -c keymap-drawer/config.yaml draw keymap-drawer/keymap.yaml keymap-drawer/combos.yaml -j keymap-drawer/lily58_info.json -l LAYOUT -o keymap-drawer/lily58.svg
