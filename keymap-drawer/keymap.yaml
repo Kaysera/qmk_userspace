@@ -1,0 +1,261 @@
+layout: {qmk_keyboard: pandakb/lily58, layout_name: LAYOUT}
+layers:
+  Base:
+  - - {t: ESC, h: 2x Gaming}
+    - '1'
+    - '2'
+    - '3'
+    - '4'
+    - '5'
+    - '6'
+    - '7'
+    - '8'
+    - '9'
+    - '0'
+    - '-'
+  - [TAB, Q, W, E, R, T, Y, U, I, O, P, ESC]
+  - [LCTL, A, S, D, F, G, H, J, K, L, ;, '''']
+  - [LSFT, Z, X, C, V, B, MS Btn1, MPLY, N, M, ',', .]
+  - - /
+    - RSFT
+    - LGUI
+    - LALT
+    - {t: SymR, h: one-shot}
+    - {t: BSPC, h: Ctrl}
+    - {t: SPC, h: Super}
+    - {t: SymL, h: one-shot}
+    - ENT
+    - RGUI
+  Nav:
+  - ['', LCAG+Sft+1, LCAG+Sft+2, LCAG+Sft+3, LCAG+Sft+4, LCAG+Sft+5, '', '', PGUP, '', '', '']
+  - - ''
+    - {t: Clear, h: field}
+    - LCAG+7
+    - LCAG+8
+    - LCAG+9
+    - ''
+    - ''
+    - {t: Select, h: word back}
+    - UP
+    - {t: Select, h: word}
+    - ''
+    - ''
+  - - {t: ▽, type: trans}
+    - LCAG+SPC
+    - LCAG+1
+    - LCAG+2
+    - LCAG+3
+    - LCAG+ENT
+    - HOME
+    - LEFT
+    - DOWN
+    - RGHT
+    - END
+    - ''
+  - - {t: ▽, type: trans}
+    - ''
+    - LCAG+4
+    - LCAG+5
+    - LCAG+6
+    - ''
+    - ''
+    - ''
+    - ''
+    - Sft+Gui+M
+    - PGDN
+    - ''
+  - - ''
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - ''
+    - ''
+    - ''
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+  Super:
+  - ['', Gui+1, Gui+2, Gui+3, Gui+4, Gui+5, Gui+6, Gui+7, Gui+8, Gui+9, Gui+0, '']
+  - ['', Gui+Q, Gui+W, Gui+E, Gui+R, Gui+T, Gui+Y, Gui+U, Gui+I, Gui+O, Gui+P, '']
+  - - {t: ▽, type: trans}
+    - Gui+A
+    - Gui+S
+    - Gui+D
+    - Gui+F
+    - Gui+G
+    - Gui+H
+    - Gui+J
+    - Gui+K
+    - Gui+L
+    - Gui+;
+    - ''
+  - - {t: ▽, type: trans}
+    - Gui+Z
+    - Gui+X
+    - Gui+C
+    - Gui+V
+    - Gui+B
+    - ''
+    - ''
+    - Gui+N
+    - Gui+M
+    - Gui+,
+    - Gui+.
+  - - Gui+/
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - ''
+    - ''
+    - ''
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+  Ctrl:
+  - ['', Ctl+1, Ctl+2, Ctl+3, Ctl+4, Ctl+5, Ctl+6, Ctl+7, Ctl+8, Ctl+9, Ctl+0, '']
+  - ['', Ctl+Q, Ctl+W, Ctl+E, Ctl+R, Ctl+T, Ctl+Y, Ctl+U, Ctl+I, Ctl+O, Ctl+P, '']
+  - - {t: ▽, type: trans}
+    - Ctl+A
+    - Ctl+S
+    - Ctl+D
+    - Ctl+F
+    - Ctl+G
+    - Ctl+H
+    - Ctl+J
+    - Ctl+K
+    - Ctl+L
+    - Ctl+;
+    - ''
+  - - {t: ▽, type: trans}
+    - Ctl+Z
+    - Ctl+X
+    - Ctl+C
+    - Ctl+V
+    - Ctl+B
+    - ''
+    - ''
+    - Ctl+N
+    - Ctl+M
+    - Ctl+,
+    - Ctl+.
+  - - Ctl+/
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+    - ''
+    - ''
+    - ''
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+  SymL:
+  - ['', F1, F2, F3, F4, F5, '', '', '', '', '', '']
+  - - Sft+TAB
+    - {t: GRV, h: literal}
+    - <
+    - '>'
+    - /
+    - AltGr+1
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - {t: ▽, type: trans}
+    - Sft+1
+    - Sft+]
+    - Sft+7
+    - Sft+0
+    - Sft+6
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - {t: ▽, type: trans}
+    - AltGr+4
+    - ']'
+    - AltGr+[
+    - AltGr+]
+    - Sft+5
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+  - - ''
+    - {t: ▽, type: trans}
+    - {t: Discord, h: silence}
+    - {t: Discord, h: mute}
+    - {t: Clear, h: field}
+    - BSPC
+    - SPC
+    - DEL
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+  SymR:
+  - ['', '', '', '', '', '', F6, F7, F8, F9, F10, PSCR]
+  - ['', '', '', '', '', '', 'Sft+[', AltGr+', AltGr+#, Sft+4, AltGr+`, '']
+  - - {t: ▽, type: trans}
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - AltGr+3
+    - Sft+8
+    - Sft+9
+    - Sft+,
+    - Sft+2
+    - ''
+  - - {t: ▽, type: trans}
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - ''
+    - AltGr+2
+    - Sft+.
+    - ','
+    - .
+  - - '-'
+    - {t: ▽, type: trans}
+    - {t: Discord, h: silence}
+    - {t: Discord, h: mute}
+    - DEL
+    - BSPC
+    - SPC
+    - DEL
+    - {t: ▽, type: trans}
+    - {t: ▽, type: trans}
+  Gaming:
+  - - {t: ESC, h: 2x Base}
+    - '1'
+    - '2'
+    - '3'
+    - '4'
+    - '5'
+    - '6'
+    - '7'
+    - '8'
+    - '9'
+    - '0'
+    - '-'
+  - [TAB, Q, W, E, R, T, Y, U, I, O, P, ']']
+  - [LSFT, A, S, D, F, G, H, J, K, L, ;, '''']
+  - [LCTL, Z, X, C, V, B, MS Btn1, MPLY, N, M, ',', .]
+  - - /
+    - {t: CAPS, h: Shift}
+    - LALT
+    - LGUI
+    - LALT
+    - SPC
+    - {t: SPC, h: Super}
+    - {t: ENT, h: Super}
+    - RGUI
+    - RALT

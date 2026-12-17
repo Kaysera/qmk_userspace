@@ -1,0 +1,55 @@
+name: Draw keymap
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'keyboards/pandakb/lily58/keymaps/kaysera/**'
+      - 'keymap-drawer/config.yaml'
+      - 'keymap-drawer/combos.yaml'
+      - 'keymap-drawer/lily58_info.json'
+      - '.github/workflows/draw-keymap.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/checkout@v4
+        with:
+          repository: Kaysera/qmk_lily58
+          ref: pandakb-lily58
+          path: qmk_firmware
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+
+      - name: Install tools
+        run: pip install qmk keymap-drawer
+
+      - name: Convert keymap.c to keymap.json
+        working-directory: qmk_firmware
+        env:
+          QMK_USERSPACE: ${{ github.workspace }}
+        run: qmk c2json --no-cpp "$GITHUB_WORKSPACE/keyboards/pandakb/lily58/keymaps/kaysera/keymap.c" -o "$RUNNER_TEMP/keymap.json"
+
+      - name: Parse keymap
+        run: keymap -c keymap-drawer/config.yaml parse -q "$RUNNER_TEMP/keymap.json" -c 12 --layer-names Base Nav Super Ctrl SymL SymR Gaming -o keymap-drawer/keymap.yaml
+
+      - name: Draw keymap
+        run: keymap -c keymap-drawer/config.yaml draw keymap-drawer/keymap.yaml keymap-drawer/combos.yaml -j keymap-drawer/lily58_info.json -l LAYOUT -o keymap-drawer/lily58.svg
+
+      - name: Commit diagram
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add keymap-drawer/keymap.yaml keymap-drawer/lily58.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "Update keymap diagram"
+            git push
+          fi

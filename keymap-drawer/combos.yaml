@@ -1,0 +1,3 @@
+combos:
+  - {p: [53, 54], k: Nav, l: [Base]}
+  - {p: [36, 49], k: Caps, l: [Base]}

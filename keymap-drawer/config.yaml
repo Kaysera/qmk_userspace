@@ -1,0 +1,25 @@
+parse_config:
+  qmk_remove_keycode_prefix: [KC_]
+  modifier_fn_map:
+    special_combinations:
+      left_ctrl+left_alt+left_gui: LCAG
+      left_ctrl+left_alt+left_gui+left_shift: LCAG+Sft
+  raw_binding_map:
+    ONESHOT_LEFT: {t: SymR, h: one-shot}
+    ONESHOT_RIGHT: {t: SymL, h: one-shot}
+    LEFT_THUMB_BACK: {t: BSPC, h: Ctrl}
+    RIGHT_THUMB_SPACE: {t: SPC, h: Super}
+    ENTER_MOD: {t: ENT, h: Super}
+    LEFT_SHIFT: {t: CAPS, h: Shift}
+    RIGHT_SHIFT: {t: CAPS, h: Shift}
+    GRV_LIT: {t: GRV, h: literal}
+    KC_CLEAR_FIELD: {t: Clear, h: field}
+    KC_NUBS: "<"
+    LSFT(KC_NUBS): ">"
+    MS_BTN1: "MS Btn1"
+    SELWORD: {t: Select, h: word}
+    SELWBAK: {t: Select, h: word back}
+    SILENCE_DISCORD: {t: Discord, h: silence}
+    MUTE_DISCORD: {t: Discord, h: mute}
+    TD(TD_ESC_GAMING): {t: ESC, h: 2x Gaming}
+    TD(TD_ESC_GAMING_REVERT): {t: ESC, h: 2x Base}
