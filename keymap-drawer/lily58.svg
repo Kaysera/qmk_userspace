@@ -360,9 +360,10 @@ text.hyper { fill: #5b21b6; }
 <text x="0" y="0" class="key sym tap layer-activator">SymR</text>
 </a><text x="0" y="24" class="key sym hold"><tspan style="font-size: 88%">one-shot</tspan></text>
 </g>
-<g transform="translate(364, 280)" class="key keypos-53">
-<rect rx="6" ry="6" x="-26" y="-40" width="52" height="80" class="key"/>
-<text x="0" y="0" class="key tap">Bksp</text>
+<g transform="translate(364, 280)" class="key ctrl keypos-53">
+<rect rx="6" ry="6" x="-26" y="-40" width="52" height="80" class="key ctrl"/>
+<text x="0" y="0" class="key ctrl tap">Bksp</text>
+<text x="0" y="38" class="key ctrl hold">Ctrl</text>
 </g>
 <g transform="translate(560, 280)" class="key keypos-54">
 <rect rx="6" ry="6" x="-26" y="-40" width="52" height="80" class="key"/>
@@ -463,7 +464,7 @@ text.hyper { fill: #5b21b6; }
 <g transform="translate(84, 105)" class="key keypos-13">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="0" class="key tap">Clear</text>
-<text x="0" y="24" class="key hold">field</text>
+<text x="0" y="24" class="key hold">to end</text>
 </g>
 <g transform="translate(140, 91)" class="key hyper keypos-14">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key hyper"/>
@@ -851,7 +852,7 @@ text.hyper { fill: #5b21b6; }
 <g transform="translate(280, 266)" class="key keypos-52">
 <rect rx="6" ry="6" x="-26" y="-26" width="52" height="52" class="key"/>
 <text x="0" y="0" class="key tap">Clear</text>
-<text x="0" y="24" class="key hold">field</text>
+<text x="0" y="24" class="key hold">to end</text>
 </g>
 <g transform="translate(364, 280)" class="key keypos-53">
 <rect rx="6" ry="6" x="-26" y="-40" width="52" height="80" class="key"/>
@@ -1339,4 +1340,4 @@ text.hyper { fill: #5b21b6; }
 </g>
 </g>
 </g>
-</svg>
+<text x="954.0" y="1918.0" class="footer">Amarillo: Shift · Verde: AltGr · Azul: Super · Naranja: Ctrl · Morado: Alt · Violeta: Hyper</text></svg>

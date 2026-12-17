@@ -7,6 +7,7 @@ enum layer_number {
   _NAVLAYER,
   _SYMLAYERLEFT,
   _SYMLAYERRIGHT,
+  _CTRLLAYER,
   _GAMING,
 };
 

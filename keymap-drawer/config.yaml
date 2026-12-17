@@ -16,6 +16,7 @@ parse_config:
     # Layer activators / custom keys
     ONESHOT_LEFT: {t: SymR, h: one-shot, type: sym}
     ONESHOT_RIGHT: {t: SymL, h: one-shot, type: sym}
+    LEFT_THUMB_BACK: {t: Bksp, h: Ctrl, type: ctrl}
     LEFT_SHIFT: {t: Caps, h: Shift, type: shift}
     RIGHT_SHIFT: {t: Caps, h: Shift, type: shift}
     TD(TD_ESC_GAMING): {t: Esc, h: "2x Gaming"}
@@ -88,7 +89,7 @@ parse_config:
 
     # Text / editing helpers
     GRV_LIT: {t: "`"}
-    KC_CLEAR_FIELD: {t: Clear, h: field}
+    KC_CLEAR_FIELD: {t: Clear, h: "to end"}
     SELWBAK: {t: Select, h: word back}
     SELWORD: {t: Select, h: word}
 
@@ -116,6 +117,7 @@ parse_config:
     LSG(KC_M): {t: Shift, h: "Super+M", type: hyper}
 
 draw_config:
+  footer_text: "Amarillo: Shift · Verde: AltGr · Azul: Super · Naranja: Ctrl · Morado: Alt · Violeta: Hyper"
   svg_extra_style: |
     /* Modifier colors */
     rect.super { fill: #dbeafe; }

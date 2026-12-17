@@ -44,6 +44,9 @@ void oled_render_layer_state(void) {
         case _SYMLAYERLEFT:
             oled_write("SymL ", false);
             break;
+        case _CTRLLAYER:
+            oled_write("Ctrl ", false);
+            break;
         case _GAMING:
             oled_write("Games", false);
             break;
